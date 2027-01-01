@@ -1,16 +1,16 @@
 <div align="center">
-  <table>
-    <tr>
-      <td align="center" valign="middle" style="border: none;">
-        <img src="./assets/logo.png" alt="Nyxlo Client Logo" width="80" />
-      </td>
-      <td align="left" valign="middle" style="border: none;">
-        <h1>Nyxlo Client</h1>
-        <p><b>Oficjalny rebranding projektu Nexus Client</b></p>
-      </td>
-    </tr>
-  </table>
+  <h3>
+    <img src="./assets/logo.png" alt="Nyxlo Client Logo" width="150" align="absmiddle" />
+    &nbsp;&nbsp;
+    Nyxlo Client
+  </h3>
+  <p><b>Oficjalny rebranding projektu Nexus Client</b></p>
+</div>
 
+
+<br />
+
+<div align="center">
   <p>
     <a href="https://minecraft.net"><img src="https://img.shields.io/badge/Minecraft-1.18.2+-7C3AED?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft" /></a>
     <a href="https://discord.gg/UzpABzmfb3"><img src="https://img.shields.io/discord/1556332876331753602?style=for-the-badge&label=Discord&color=5B21B6&logo=discord&logoColor=white" alt="Discord" /></a>

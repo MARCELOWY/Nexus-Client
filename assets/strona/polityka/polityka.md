@@ -2,7 +2,7 @@
   <table>
     <tr>
       <td align="center" valign="middle" style="border: none;">
-        <img src="/assets/logo.png" alt="Nyxlo Client Logo" width="80" />
+        <img src="https://raw.githubusercontent.com/MARCELOWY/Nyxlo-Client/main/assets/logo.png" alt="Nyxlo Client Logo" width="80" />
       </td>
       <td align="left" valign="middle" style="border: none;">
         <h1>Polityka Prywatności — Nyxlo Client</h1>
